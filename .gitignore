@@ -1,0 +1,10 @@
+env/
+venv/
+__pycache__/
+*.pyd
+*.dll
+*.so
+*.exe
+*.zip
+*.mp4
+*.pth
