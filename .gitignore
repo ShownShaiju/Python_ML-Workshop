@@ -1,10 +1,14 @@
 env/
 venv/
 __pycache__/
-*.pyd
 *.dll
+*.pyd
 *.so
 *.exe
 *.zip
 *.mp4
 *.pth
+*.pb
+*.onnx
+*.h5
+*.tflite
